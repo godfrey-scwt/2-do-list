@@ -1,2 +1,6 @@
-my_tasks = []
+def main():
+  my_tasks = []
 
+  while True:
+  print("\n1. Add task,\n2. Views tasks,\n3. Exit")
+  choice = input("Choose: ")  
