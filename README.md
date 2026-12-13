@@ -41,10 +41,9 @@ It's a small project that practises core programming skills: loops, user input, 
 3. Start the program:
 
    ```bash
-   python main.py
+   python my_tasks.py
    ```
 
-   > Replace `main.py` with the actual name of your script file.
    > On some systems use `python3` instead of `python`.
 
 ## Example Usage
@@ -61,7 +60,7 @@ Task added!
 
 ## Future Improvements
 
-- Mark tasks as complete
+- Mark tasks complete
 - Delete or edit tasks
 - Save tasks to a file so they persist between runs
 
